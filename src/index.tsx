@@ -121,7 +121,7 @@ app.get('/', (c) => {
     <div>
       <div class="hero">
         <h1><i class="fas fa-tools"></i> Black Tower Fit Up Calculator</h1>
-        <p>Enter Shell Thickness to check Fit Up availability</p>
+        <p>Enter Shell Thickness & Perimeter to check Fit Up availability</p>
       </div>
 
       <div class="card">
