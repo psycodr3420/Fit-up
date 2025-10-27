@@ -7,7 +7,7 @@ async function calculate() {
 
   // Validate inputs
   if (!shell1Perimeter || !shell1Thickness || !shell2Perimeter || !shell2Thickness) {
-    alert('모든 입력값을 입력해주세요.');
+    alert('Please fill in all fields.');
     return;
   }
 
@@ -28,14 +28,14 @@ async function calculate() {
 
     if (!response.ok) {
       const error = await response.json();
-      alert('오류: ' + (error.error || '계산에 실패했습니다.'));
+      alert('Error: ' + (error.error || 'Calculation failed.'));
       return;
     }
 
     const data = await response.json();
     displayResult(data);
   } catch (error) {
-    alert('서버 오류가 발생했습니다.');
+    alert('Server error occurred.');
     console.error(error);
   }
 }
@@ -46,7 +46,7 @@ function displayResult(data) {
   const isSuccess = data.canFitUp === 'YES';
   const statusClass = isSuccess ? 'success' : 'failure';
   const statusIcon = isSuccess ? 'fa-check-circle' : 'fa-times-circle';
-  const statusText = isSuccess ? 'Fit Up 가능합니다!' : 'Fit Up 불가능합니다!';
+  const statusText = isSuccess ? 'Fit Up is Possible!' : 'Fit Up is Not Possible!';
 
   resultDiv.innerHTML = `
     <div class="result-card">
@@ -75,7 +75,7 @@ function displayResult(data) {
       </div>
 
       <div class="result-section">
-        <h3><i class="fas fa-info-circle"></i> 상세 정보</h3>
+        <h3><i class="fas fa-info-circle"></i> Detailed Information</h3>
         
         <h4 style="color: #667eea; margin: 1rem 0 0.5rem 0;">
           <i class="fas fa-layer-group"></i> Shell 1

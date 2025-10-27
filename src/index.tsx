@@ -121,7 +121,7 @@ app.get('/', (c) => {
     <div>
       <div class="hero">
         <h1><i class="fas fa-tools"></i> Black Tower Fit Up Calculator</h1>
-        <p>Shell Thickness를 입력하여 Fit Up 가능 여부를 확인하세요</p>
+        <p>Enter Shell Thickness to check Fit Up availability</p>
       </div>
 
       <div class="card">
@@ -130,13 +130,13 @@ app.get('/', (c) => {
           <label for="shell1Perimeter">
             <i class="fas fa-ruler-horizontal"></i> Perimeter (mm)
           </label>
-          <input type="number" id="shell1Perimeter" step="0.01" placeholder="예: 1350" />
+          <input type="number" id="shell1Perimeter" step="0.01" placeholder="e.g., 1350" />
         </div>
         <div class="input-group">
           <label for="shell1Thickness">
             <i class="fas fa-arrows-alt-h"></i> Thickness (mm)
           </label>
-          <input type="number" id="shell1Thickness" step="0.01" placeholder="예: 25" />
+          <input type="number" id="shell1Thickness" step="0.01" placeholder="e.g., 25" />
         </div>
       </div>
 
@@ -146,13 +146,13 @@ app.get('/', (c) => {
           <label for="shell2Perimeter">
             <i class="fas fa-ruler-horizontal"></i> Perimeter (mm)
           </label>
-          <input type="number" id="shell2Perimeter" step="0.01" placeholder="예: 1360" />
+          <input type="number" id="shell2Perimeter" step="0.01" placeholder="e.g., 1360" />
         </div>
         <div class="input-group">
           <label for="shell2Thickness">
             <i class="fas fa-arrows-alt-h"></i> Thickness (mm)
           </label>
-          <input type="number" id="shell2Thickness" step="0.01" placeholder="예: 24.5" />
+          <input type="number" id="shell2Thickness" step="0.01" placeholder="e.g., 24.5" />
         </div>
       </div>
 
